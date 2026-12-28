@@ -2,12 +2,6 @@
 
 A security proxy for LLM apps. It screens requests and responses, flags attacks, and records incidents for review.
 
-`Python` `FastAPI` `PostgreSQL` `Celery` `Redis` `Next.js` `TypeScript`
-
-> One of four projects on running AI agents safely: [AgentHub](https://github.com/asquitt/agent-hub) · **AgentGuard** · [AgentTrace](https://github.com/asquitt/agent-trace) · [SynthArena](https://github.com/asquitt/synth-arena)
-
-## Overview
-
 Apps that send user input to an LLM can be tricked: prompt injection, leaked personal data, tool calls the user never meant to make. AgentGuard sits between the app and the model provider. Every request runs through a set of detectors, and AgentGuard decides whether to pass, monitor, warn, redact, or block it. Anything suspicious becomes an incident in a review dashboard.
 
 ## Features
